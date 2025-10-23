@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/diat01/task-tracker/pkg/storage"
+	"github.com/diat01/task-tracker/internal/storage"
 )
 
 func setupTestCommander(t *testing.T) (*Commander, func()) {

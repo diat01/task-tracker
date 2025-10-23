@@ -5,7 +5,7 @@ import (
 	"errors"
 	"os"
 
-	"github.com/diat01/task-tracker/pkg/task"
+	"github.com/diat01/task-tracker/internal/task"
 )
 
 const defaultFilePath = "tasks.json"

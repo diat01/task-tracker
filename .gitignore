@@ -1,2 +1,21 @@
+# Binaries
 task-cli
+task-cli.exe
+*.exe
+
+# Task data
 tasks.json
+test_*.json
+
+# Test coverage
+*.out
+coverage.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

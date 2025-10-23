@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/diat01/task-tracker/pkg/task"
+	"github.com/diat01/task-tracker/internal/task"
 )
 
 func setupTestStorage(t *testing.T) (*Storage, func()) {

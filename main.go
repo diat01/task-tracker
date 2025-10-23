@@ -3,8 +3,8 @@ package main
 import (
 	"os"
 
-	"github.com/diat01/task-tracker/pkg/commands"
-	"github.com/diat01/task-tracker/pkg/storage"
+	"github.com/diat01/task-tracker/internal/commands"
+	"github.com/diat01/task-tracker/internal/storage"
 	"github.com/fatih/color"
 )
 

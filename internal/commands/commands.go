@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/diat01/task-tracker/pkg/storage"
-	"github.com/diat01/task-tracker/pkg/task"
+	"github.com/diat01/task-tracker/internal/storage"
+	"github.com/diat01/task-tracker/internal/task"
 	"github.com/fatih/color"
 )
 
